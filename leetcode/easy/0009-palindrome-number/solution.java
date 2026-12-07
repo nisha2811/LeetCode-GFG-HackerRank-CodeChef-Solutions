@@ -14,20 +14,20 @@ class Solution
         // }
         // return (x == reverse || x == reverse / 10);
 
-        String s = String.valueOf(x);
-        String reverse = new StringBuilder(s).reverse().toString();
-        return s.equals(reverse);
-
         // String s = String.valueOf(x);
-        // int left = 0; 
-        // int right = s.length() - 1;
-        // while(left < right)
-        // {
-        //     if(s.charAt(left++) != s.charAt(right--))
-        //     {
-        //         return false;
-        //     }
-        // }
-        // return true;
+        // String reverse = new StringBuilder(s).reverse().toString();
+        // return s.equals(reverse);
+        
+        String s = String.valueOf(x);
+        int left = 0; 
+        int right = s.length() - 1;
+        while(left < right)
+        {
+            if(s.charAt(left++) != s.charAt(right--))
+            {
+                return false;
+            }
+        }
+        return true;
     }
 }
