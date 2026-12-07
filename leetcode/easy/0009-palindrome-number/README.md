@@ -50,16 +50,16 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 14 ms (beats 66.91%)  
-**Memory:** 45.4 MB (beats 75.84%)  
-**Submitted:** 2026-12-07T09:08:09.611Z  
+**Runtime:** 15 ms (beats 31.30%)  
+**Memory:** 44.9 MB (beats 97.74%)  
+**Submitted:** 2026-12-07T09:10:19.410Z  
 
 ```java
 class Solution 
 {
     public boolean isPalindrome(int x)
     {
-        if (x< 0 || (x != 0 && x % 10 == 0))
+        if (x < 0 || (x % 10 == 0 && x != 0))
         {
             return false;
         }
@@ -67,9 +67,9 @@ class Solution
         while(x > reverse)
         {
             reverse = reverse * 10 + x % 10;
-            x = x / 10;
+            x /= 10;
         }
-        return (x == reverse || x == reverse/10);
+        return (x == reverse || x == reverse / 10);
     }
 }
 ```
