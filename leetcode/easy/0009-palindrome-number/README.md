@@ -50,15 +50,29 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 17 ms (beats 12.96%)  
-**Memory:** 45.4 MB (beats 60.61%)  
-**Submitted:** 2026-12-07T09:16:22.391Z  
+**Runtime:** 15 ms (beats 31.30%)  
+**Memory:** 44.9 MB (beats 97.74%)  
+**Submitted:** 2026-12-07T09:18:37.102Z  
 
 ```java
 class Solution 
 {
     public boolean isPalindrome(int x)
     {
+        /* ------ Convert to String ------*/
+        String s = String.valueOf(x);
+        int left = 0; 
+        int right = s.length() - 1;
+        while(left < right)
+        {
+            if(s.charAt(left++) != s.charAt(right--))
+            {
+                return false;
+            }
+        }
+        return true;
+
+
         // if (x < 0 || (x % 10 == 0 && x != 0))
         // {
         //     return false;
@@ -71,21 +85,11 @@ class Solution
         // }
         // return (x == reverse || x == reverse / 10);
 
+
+        /* ------ USING STRING BUILDER ------ */
         // String s = String.valueOf(x);
         // String reverse = new StringBuilder(s).reverse().toString();
         // return s.equals(reverse);
-        
-        String s = String.valueOf(x);
-        int left = 0; 
-        int right = s.length() - 1;
-        while(left < right)
-        {
-            if(s.charAt(left++) != s.charAt(right--))
-            {
-                return false;
-            }
-        }
-        return true;
     }
 }
 ```
