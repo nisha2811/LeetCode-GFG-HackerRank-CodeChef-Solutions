@@ -53,24 +53,23 @@ Explanation: a@b.com is repeated two times.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 297 ms (beats 98.88%)  
+**Runtime:** 337 ms (beats 84.83%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-07T08:09:25.374Z  
+**Submitted:** 2026-12-07T08:10:08.793Z  
 
 ```sql
 # Write your MySQL query statement below
+
 -- SELECT email AS Email
 -- FROM Person
 -- GROUP BY email
 -- HAVING COUNT(*) > 1;
 
-SELECT DISTINCT 
-    p.email as Email
+SELECT DISTINCT p.email as Email
 FROM Person p
-
 JOIN Person q
-    ON p.email = q.email
-    AND p.id != q.id;
+ON p.email = q.email
+AND p.id != q.id;
 ```
 
 ---
