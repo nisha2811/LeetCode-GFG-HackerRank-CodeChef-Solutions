@@ -81,16 +81,16 @@ addressId = 1 contains information about the address of personId = 2.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 426 ms (beats 67.28%)  
+**Runtime:** 300 ms (beats 99.97%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-07T07:28:13.959Z  
+**Submitted:** 2026-12-07T07:29:34.820Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT p.firstName, p.lastName, a.city, a.state 
-FROM Person as p
-LEFT JOIN Address as a 
-ON p.personId = a.personId;
+SELECT Person.firstName, Person.lastName, Address.city, Address.state 
+FROM Person
+LEFT JOIN Address 
+ON Person.personId = Address.personId;
 ```
 
 ---
