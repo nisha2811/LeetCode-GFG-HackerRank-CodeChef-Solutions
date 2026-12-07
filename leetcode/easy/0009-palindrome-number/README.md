@@ -51,25 +51,37 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 
 **Language:** Java  
 **Runtime:** 15 ms (beats 31.30%)  
-**Memory:** 44.9 MB (beats 97.74%)  
-**Submitted:** 2026-12-07T09:10:19.410Z  
+**Memory:** 45.5 MB (beats 44.14%)  
+**Submitted:** 2026-12-07T09:13:17.073Z  
 
 ```java
 class Solution 
 {
     public boolean isPalindrome(int x)
     {
-        if (x < 0 || (x % 10 == 0 && x != 0))
+        // if (x < 0 || (x % 10 == 0 && x != 0))
+        // {
+        //     return false;
+        // }
+        // int reverse = 0;
+        // while(x > reverse)
+        // {
+        //     reverse = reverse * 10 + x % 10;
+        //     x /= 10;
+        // }
+        // return (x == reverse || x == reverse / 10);
+
+        String s = String.valueOf(x);
+        int left = 0; 
+        int right = s.length() - 1;
+        while(left < right)
         {
-            return false;
+            if(s.charAt(left++) != s.charAt(right--))
+            {
+                return false;
+            }
         }
-        int reverse = 0;
-        while(x > reverse)
-        {
-            reverse = reverse * 10 + x % 10;
-            x /= 10;
-        }
-        return (x == reverse || x == reverse / 10);
+        return true;
     }
 }
 ```
