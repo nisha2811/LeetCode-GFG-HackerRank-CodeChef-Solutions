@@ -78,17 +78,21 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 488 ms (beats 86.24%)  
+**Runtime:** 448 ms (beats 95.76%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-07T08:47:55.357Z  
+**Submitted:** 2026-12-07T08:49:29.887Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT c.name AS Customers 
-FROM Customers c
-LEFT JOIN Orders o
-ON c.id = o.customerId
-WHERE o.id IS NULL;
+-- SELECT c.name AS Customers 
+-- FROM Customers c
+-- LEFT JOIN Orders o
+-- ON c.id = o.customerId
+-- WHERE o.id IS NULL;
+
+SELECT name AS Customers
+FROM Customers
+WHERE id NOT IN (SELECT customerId FROM Orders); 
 ```
 
 ---
