@@ -53,9 +53,9 @@ Explanation: a@b.com is repeated two times.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 75 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-07T08:09:19.872Z  
+**Runtime:** 297 ms (beats 98.88%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-07T08:09:25.374Z  
 
 ```sql
 # Write your MySQL query statement below
