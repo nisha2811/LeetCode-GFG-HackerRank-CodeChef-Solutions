@@ -28,7 +28,7 @@ ch is a lowercase or uppercase English letter.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-08T06:21:03.488Z  
+**Submitted:** 2026-12-08T06:22:03.231Z  
 
 ```java
 import java.util.Scanner;
@@ -43,9 +43,9 @@ class GFG
         // code here
         if(ch == 'a' || ch == 'e' || ch == 'i' || ch =='o' || ch == 'u' ||
             ch == 'A' || ch == 'E' || ch == 'I' || ch =='O' || ch == 'U')
-            {
-                System.out.println(true);
-            }
+        {
+            System.out.println(true);
+        }
         else
         {
             System.out.println(false);
