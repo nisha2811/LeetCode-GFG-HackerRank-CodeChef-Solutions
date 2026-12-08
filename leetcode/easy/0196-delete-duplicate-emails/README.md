@@ -58,14 +58,14 @@ Explanation: john@example.com is repeated two times. We keep the row with the sm
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 649 ms (beats 91.97%)  
-**Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-08T07:53:57.732Z  
+**Runtime:** 72 ms  
+**Memory:** 0B  
+**Submitted:** 2026-12-08T07:54:45.310Z  
 
 ```sql
--- # Write your MySQL query statement below
--- DELETE p from person p, person p1
--- where  p.email = p1.email and p.id>p1.id;
+# Write your MySQL query statement below
+-- DELETE p1 FROM Person p1, Person p2
+-- WHERE  p1.email = p2.email AND p1.id > p2.id;
 
 DELETE p1 FROM Person p1
 JOIN Person p2
