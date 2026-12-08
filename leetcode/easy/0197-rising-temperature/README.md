@@ -59,16 +59,16 @@ In 2015-01-04, the temperature was higher than the previous day (20 -> 30).
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 462 ms (beats 74.13%)  
+**Runtime:** 461 ms (beats 74.48%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-08T09:02:33.634Z  
+**Submitted:** 2026-12-08T09:04:13.707Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT w1.id from weather w1
-inner join weather w2
-on datediff(w1.recordDate, w2.recordDate) = 1
-where w1.temperature > w2.temperature
+SELECT w1.id FROM Weather w1
+INNER JOIN Weather w2
+ON DATEDIFF(w1.recordDate, w2.recordDate) = 1
+WHERE w1.temperature > w2.temperature
 ```
 
 ---
