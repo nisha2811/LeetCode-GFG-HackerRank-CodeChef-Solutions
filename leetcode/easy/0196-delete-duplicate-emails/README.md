@@ -58,9 +58,9 @@ Explanation: john@example.com is repeated two times. We keep the row with the sm
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 72 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-08T07:54:45.310Z  
+**Runtime:** 698 ms (beats 86.35%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-08T07:54:50.463Z  
 
 ```sql
 # Write your MySQL query statement below
