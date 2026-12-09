@@ -1,7 +1,9 @@
 import java.util.Scanner;
 
-class GFG {
-    public static void main(String[] args) {
+class GFG 
+{
+    public static void main(String[] args)
+    {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
@@ -10,7 +12,7 @@ class GFG {
         {
             System.out.print(i + " ");
         }
-            System.out.print(n*2);
+        System.out.print(n*2);
 
         sc.close();
     }
