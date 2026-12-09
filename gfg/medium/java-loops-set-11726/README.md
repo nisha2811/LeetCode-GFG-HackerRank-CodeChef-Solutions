@@ -11,13 +11,15 @@ _Description not available._
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T05:32:34.292Z  
+**Submitted:** 2026-12-09T05:32:57.875Z  
 
 ```java
 import java.util.Scanner;
 
-class GFG {
-    public static void main(String[] args) {
+class GFG 
+{
+    public static void main(String[] args)
+    {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
@@ -26,7 +28,7 @@ class GFG {
         {
             System.out.print(i + " ");
         }
-            System.out.print(n*2);
+        System.out.print(n*2);
 
         sc.close();
     }
