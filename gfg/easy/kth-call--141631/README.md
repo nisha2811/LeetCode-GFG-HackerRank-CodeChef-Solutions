@@ -25,7 +25,7 @@ Output: 1 2
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T05:23:08.009Z  
+**Submitted:** 2026-12-10T05:23:14.920Z  
 
 ```java
 class Solution 
@@ -33,7 +33,8 @@ class Solution
     // declare the variable count here
     int count;    
     
-    void utility() {
+    void utility() 
+    {
 
         // increases the value of count by 1
         count++;
