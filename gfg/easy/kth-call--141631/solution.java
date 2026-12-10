@@ -3,7 +3,8 @@ class Solution
     // declare the variable count here
     int count;    
     
-    void utility() {
+    void utility() 
+    {
 
         // increases the value of count by 1
         count++;
