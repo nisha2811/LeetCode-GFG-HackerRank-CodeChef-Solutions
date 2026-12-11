@@ -117,9 +117,9 @@ According to orders 3 and 4 in the Orders table, it is easy to tell that only sa
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 122 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-11T06:31:20.366Z  
+**Runtime:** 1795 ms (beats 45.45%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-11T06:31:27.224Z  
 
 ```sql
 # Write your MySQL query statement below
