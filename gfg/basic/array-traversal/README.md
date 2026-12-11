@@ -27,11 +27,13 @@ Explanation: Just traverse and print the numbers.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T05:40:27.432Z  
+**Submitted:** 2026-12-11T05:40:35.191Z  
 
 ```java
-class Solution {
-    public void arrayTraversal(int[] arr) {
+class Solution 
+{
+    public void arrayTraversal(int[] arr) 
+    {
         // code here
         for(int i : arr)
         {
