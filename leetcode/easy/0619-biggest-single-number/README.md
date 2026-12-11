@@ -84,9 +84,9 @@ Explanation: There are no single numbers in the input table so we return null.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 434 ms (beats 68.89%)  
+**Runtime:** 393 ms (beats 78.52%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-11T06:54:53.511Z  
+**Submitted:** 2026-12-11T06:56:06.584Z  
 
 ```sql
 # Write your MySQL query statement below
