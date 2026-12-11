@@ -1,5 +1,7 @@
-class Solution {
-    public void arrayTraversal(int[] arr) {
+class Solution 
+{
+    public void arrayTraversal(int[] arr) 
+    {
         // code here
         for(int i : arr)
         {
