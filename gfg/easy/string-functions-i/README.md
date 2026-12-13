@@ -1,0 +1,109 @@
+# String Functions
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
+
+## Problem
+
+Given two strings  **s1**  and  **s2**, perform the following operations on s1:
+
+- trim() should remove all leading and trailing spaces from s1.
+- exists() should find the first occurrence of s2 in s1 and return its index. If s2 is not present, return -1.
+- titleIt() should convert the first character of each word in s1 to uppercase.
+- casesSwap() should swap the case of every character in s1.
+
+Implement these operations and return the required results.
+
+ **Examples:** 
+
+```
+Input: s1 = "hello", s2 = "llo"
+Output:
+hello 
+2 
+Hello 
+HELLO
+```
+
+```
+Input: s1 = " Hello World ", s2 = "geek"
+Output:
+Hello World
+-1
+Hello World
+hELLO wORLD
+```
+
+## Solution
+
+**Language:** Java  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-13T14:16:56.542Z  
+
+```java
+class Solution {
+    public String trim(String s1)
+    {
+        // code here
+        return s1.trim();    
+    }
+
+    public int exists(String s1, String s2) 
+    {
+        // code here
+       return s1.indexOf(s2);
+    }
+
+        
+    public String titleIt(String s1)
+    {
+        // code here
+        StringBuilder result = new StringBuilder();
+        boolean capitalizeNext = true;
+        for (char c : s1.toCharArray()) 
+        {
+            if (Character.isWhitespace(c))
+            {
+                capitalizeNext = true;
+                result.append(c);
+            } else if (capitalizeNext) 
+            {
+                result.append(Character.toUpperCase(c));
+                capitalizeNext = false;
+            } 
+            else 
+            {
+                result.append(c);
+            }
+        }
+        return result.toString();
+    }
+        
+
+    public String casesSwap(String s1) 
+    {
+        // code here
+        StringBuilder result = new StringBuilder();
+        for (char c : s1.toCharArray()) 
+        {
+            if (Character.isUpperCase(c)) 
+            {
+                result.append(Character.toLowerCase(c));
+            } 
+            else if (Character.isLowerCase(c)) 
+            {
+                result.append(Character.toUpperCase(c));
+            } 
+            else 
+            {
+                result.append(c);
+            }
+        }
+        return result.toString();
+    }
+}
+```
+
+---
+
+[View on GeeksforGeeks](https://practice.geeksforgeeks.org/problems/string-functions-i/1)
