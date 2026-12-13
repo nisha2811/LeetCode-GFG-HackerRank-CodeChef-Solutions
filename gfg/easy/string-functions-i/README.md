@@ -38,10 +38,11 @@ hELLO wORLD
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T14:16:56.542Z  
+**Submitted:** 2026-12-13T14:17:05.865Z  
 
 ```java
-class Solution {
+class Solution 
+{
     public String trim(String s1)
     {
         // code here
