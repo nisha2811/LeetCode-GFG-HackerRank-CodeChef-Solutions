@@ -1,4 +1,5 @@
-class Solution {
+class Solution 
+{
     public String trim(String s1)
     {
         // code here
