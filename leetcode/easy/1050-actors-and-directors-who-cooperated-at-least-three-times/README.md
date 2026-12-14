@@ -57,16 +57,16 @@ Explanation: The only pair is (1, 1) where they cooperated exactly 3 times.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 339 ms (beats 82.95%)  
-**Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-14T06:56:29.891Z  
+**Runtime:** 96 ms  
+**Memory:** 0B  
+**Submitted:** 2026-12-14T06:57:01.605Z  
 
 ```sql
 # Write your MySQL query statement below
-select actor_id, director_id
-from actordirector
-group by actor_id, director_id
-having count(*) >= 3
+SELECT actor_id, director_id
+FROM ActorDirector
+GROUP BY actor_id, director_id
+HAVING COUNT(*) >= 3
 ```
 
 ---
