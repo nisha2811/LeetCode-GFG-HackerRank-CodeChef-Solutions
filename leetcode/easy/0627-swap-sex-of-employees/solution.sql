@@ -5,6 +5,6 @@
 --     ELSE 'm'
 -- END;
 
-UPDATE Salary SET sex = CHAR(ASCII('f') + ASCII('m') - ASCII(sex));
+-- UPDATE Salary SET sex = CHAR(ASCII('f') + ASCII('m') - ASCII(sex));
 
--- UPDATE Salary SET sex = CHAR(ASCII(sex) ^ ASCII('f') ^ ASCII('m'));
+UPDATE Salary SET sex = CHAR(ASCII(sex) ^ ASCII('f') ^ ASCII('m'));
