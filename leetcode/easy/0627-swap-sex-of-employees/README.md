@@ -62,9 +62,9 @@ Explanation:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 216 ms (beats 87.14%)  
+**Runtime:** 227 ms (beats 79.74%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-14T06:34:36.730Z  
+**Submitted:** 2026-12-14T06:34:52.445Z  
 
 ```sql
 # Write your MySQL query statement below
@@ -74,9 +74,9 @@ Explanation:
 --     ELSE 'm'
 -- END;
 
-UPDATE Salary SET sex = CHAR(ASCII('f') + ASCII('m') - ASCII(sex));
+-- UPDATE Salary SET sex = CHAR(ASCII('f') + ASCII('m') - ASCII(sex));
 
--- UPDATE Salary SET sex = CHAR(ASCII(sex) ^ ASCII('f') ^ ASCII('m'));
+UPDATE Salary SET sex = CHAR(ASCII(sex) ^ ASCII('f') ^ ASCII('m'));
 ```
 
 ---
