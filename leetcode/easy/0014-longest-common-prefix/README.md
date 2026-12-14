@@ -39,27 +39,40 @@ Explanation: There is no common prefix among the input strings.
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 61.27%)  
-**Memory:** 42.8 MB (beats 29.74%)  
-**Submitted:** 2026-12-14T09:52:58.779Z  
+**Memory:** 42.5 MB (beats 76.61%)  
+**Submitted:** 2026-12-14T09:53:22.473Z  
 
 ```java
 class Solution
 {
     public String longestCommonPrefix(String[] strs) 
     {
-        StringBuilder sb = new StringBuilder();
-        Arrays.sort(strs);
-        String first = strs[0];
-        String last = strs[strs.length - 1];
-        for(int i = 0; i < Math.min(first.length(), last.length()); i++)
+        for(int i = 0; i < strs[0].length(); i++)
         {
-            if(first.charAt(i) != last.charAt(i))
+            char currentChar = strs[0].charAt(i);
+            for(int j = 1; j < strs.length; j++)
             {
-                return sb.toString();
+                if(i == strs[j].length() || strs[j].charAt(i) != currentChar)
+                {
+                    return strs[0].substring(0, i);
+                }
             }
-            sb.append(first.charAt(i));
-        }
-        return sb.toString();
+        }  
+        return strs[0];  
+
+        // StringBuilder sb = new StringBuilder();
+        // Arrays.sort(strs);
+        // String first = strs[0];
+        // String last = strs[strs.length - 1];
+        // for(int i = 0; i < Math.min(first.length(), last.length()); i++)
+        // {
+        //     if(first.charAt(i) != last.charAt(i))
+        //     {
+        //         return sb.toString();
+        //     }
+        //     sb.append(first.charAt(i));
+        // }
+        // return sb.toString();
     }
 }
 ```
