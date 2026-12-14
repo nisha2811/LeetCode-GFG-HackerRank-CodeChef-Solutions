@@ -62,21 +62,21 @@ Explanation:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 227 ms (beats 79.74%)  
+**Runtime:** 240 ms (beats 72.44%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-14T06:34:52.445Z  
+**Submitted:** 2026-12-14T06:35:20.905Z  
 
 ```sql
 # Write your MySQL query statement below
--- UPDATE Salary 
--- SET sex = CASE
---     WHEN sex = 'm' THEN 'f'
---     ELSE 'm'
--- END;
+UPDATE Salary 
+SET sex = CASE
+    WHEN sex = 'm' THEN 'f'
+    ELSE 'm'
+END;
+
+-- UPDATE Salary SET sex = CHAR(ASCII(sex) ^ ASCII('f') ^ ASCII('m'));
 
 -- UPDATE Salary SET sex = CHAR(ASCII('f') + ASCII('m') - ASCII(sex));
-
-UPDATE Salary SET sex = CHAR(ASCII(sex) ^ ASCII('f') ^ ASCII('m'));
 ```
 
 ---
