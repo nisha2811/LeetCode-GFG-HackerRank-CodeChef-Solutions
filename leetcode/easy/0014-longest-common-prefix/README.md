@@ -39,27 +39,14 @@ Explanation: There is no common prefix among the input strings.
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 61.27%)  
-**Memory:** 42.9 MB (beats 17.63%)  
-**Submitted:** 2026-12-14T09:52:30.162Z  
+**Memory:** 42.8 MB (beats 29.74%)  
+**Submitted:** 2026-12-14T09:52:58.779Z  
 
 ```java
 class Solution
 {
     public String longestCommonPrefix(String[] strs) 
     {
-        // for(int i = 0; i < strs[0].length(); i++)
-        // {
-        //     char currentChar = strs[0].charAt(i);
-        //     for(int j = 1; j < strs.length; j++)
-        //     {
-        //         if(i == strs[j].length() || strs[j].charAt(i) != currentChar)
-        //         {
-        //             return strs[0].substring(0, i);
-        //         }
-        //     }
-        // }  
-        // return strs[0];  
-
         StringBuilder sb = new StringBuilder();
         Arrays.sort(strs);
         String first = strs[0];
