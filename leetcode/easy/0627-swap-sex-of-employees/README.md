@@ -62,9 +62,9 @@ Explanation:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 364 ms (beats 14.15%)  
+**Runtime:** 445 ms (beats 7.31%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-14T06:32:53.676Z  
+**Submitted:** 2026-12-14T06:33:07.588Z  
 
 ```sql
 # Write your MySQL query statement below
@@ -73,8 +73,6 @@ SET sex = CASE
     WHEN sex = 'm' THEN 'f'
     ELSE 'm'
 END;
-
-
 ```
 
 ---
