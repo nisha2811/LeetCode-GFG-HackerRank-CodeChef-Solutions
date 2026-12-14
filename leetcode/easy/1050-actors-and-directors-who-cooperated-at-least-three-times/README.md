@@ -57,9 +57,9 @@ Explanation: The only pair is (1, 1) where they cooperated exactly 3 times.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 96 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-14T06:57:01.605Z  
+**Runtime:** 332 ms (beats 85.49%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-14T06:57:12.969Z  
 
 ```sql
 # Write your MySQL query statement below
