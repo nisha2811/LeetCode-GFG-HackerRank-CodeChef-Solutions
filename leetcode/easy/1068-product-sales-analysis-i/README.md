@@ -87,14 +87,14 @@ From sale_id = 7, we can conclude that Apple was sold for 9000 in the year 2011.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 1292 ms (beats 64.57%)  
+**Runtime:** 1090 ms (beats 91.38%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-15T06:20:51.892Z  
+**Submitted:** 2026-12-15T06:22:18.854Z  
 
 ```sql
 # Write your MySQL query statement below
-select p.product_name, s.year, s.price from sales s
-left join product p
+SELECT p.product_name, s.year, s.price FROM Sales s
+JOIN Product p
 on p.product_id = s.product_id;
 ```
 
