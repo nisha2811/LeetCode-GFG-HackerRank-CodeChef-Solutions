@@ -68,9 +68,9 @@ Explanation: Note that we do not care about days with zero active users.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 472 ms (beats 82.89%)  
+**Runtime:** 1142 ms (beats 5.01%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-15T07:06:52.031Z  
+**Submitted:** 2026-12-15T07:07:01.961Z  
 
 ```sql
 # Write your MySQL query statement below
