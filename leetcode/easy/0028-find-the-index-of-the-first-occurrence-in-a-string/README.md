@@ -41,7 +41,7 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 42.8 MB (beats 20.67%)  
-**Submitted:** 2026-12-15T08:16:15.852Z  
+**Submitted:** 2026-12-15T08:20:45.505Z  
 
 ```java
 class Solution 
@@ -54,6 +54,20 @@ class Solution
         // for(int i=0; j = needle.length(); j <= haystack.length(); i++, j++)
         // {
         //     if(haystack.substring(i,j).equals(needle))
+        //     {
+        //         return i;
+        //     }
+        // }
+        // return -1;
+
+
+        // if(haystack.length() < needle.length())
+        // {
+        //     return -1;
+        // }
+        // for(int i = 0; i <= haystack.length() - needle.length(); i++)
+        // {
+        //     if(haystack.sustring(i, i + needle.length()).equals(needle))
         //     {
         //         return i;
         //     }
