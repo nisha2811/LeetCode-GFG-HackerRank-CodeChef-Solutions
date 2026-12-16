@@ -1,4 +1,4 @@
-class Storage<T>
+class Storage<T> 
 {
     // Code Here
     private T item;
@@ -8,7 +8,7 @@ class Storage<T>
         this.item = item;
     }
     
-    public T getItem()
+    T getItem()
     {
         return item;
     }
