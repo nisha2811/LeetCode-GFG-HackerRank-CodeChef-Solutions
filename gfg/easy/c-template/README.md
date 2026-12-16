@@ -39,7 +39,7 @@ Explanation: Create a Storage object of type string, store "GeeksForGeeks" using
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T07:27:11.454Z  
+**Submitted:** 2026-12-16T07:35:13.944Z  
 
 ```java
 class Storage<T> 
