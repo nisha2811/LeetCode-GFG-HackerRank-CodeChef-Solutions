@@ -39,10 +39,10 @@ Explanation: Create a Storage object of type string, store "GeeksForGeeks" using
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T06:07:24.426Z  
+**Submitted:** 2026-12-16T07:27:11.454Z  
 
 ```java
-class Storage<T>
+class Storage<T> 
 {
     // Code Here
     private T item;
@@ -52,7 +52,7 @@ class Storage<T>
         this.item = item;
     }
     
-    public T getItem()
+    T getItem()
     {
         return item;
     }
