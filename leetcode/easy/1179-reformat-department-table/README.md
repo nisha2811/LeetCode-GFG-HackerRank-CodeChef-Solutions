@@ -60,9 +60,9 @@ Note that the result table has 13 columns (1 for the department id + 12 for the 
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 521 ms (beats 75.80%)  
+**Runtime:** 420 ms (beats 98.12%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-16T08:00:36.578Z  
+**Submitted:** 2026-12-16T08:16:07.889Z  
 
 ```sql
 # Write your MySQL query statement below
@@ -82,20 +82,6 @@ SELECT id,
 FROM Department
 GROUP BY id
 ORDER BY id
-
-
--- SELECT
---   id,
---   MIN(
---     CASE
---       WHEN month = "Jan" THEN revenue
---     END
---   ) AS Jan_Revenue,
---   ...
--- FROM
---   Department
--- GROUP BY
---   id;
 ```
 
 ---
