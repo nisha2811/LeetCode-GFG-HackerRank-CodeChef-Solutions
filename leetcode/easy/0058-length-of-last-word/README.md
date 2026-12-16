@@ -50,18 +50,33 @@ Explanation: The last word is "joyboy" with length 6.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 9.99%)  
-**Memory:** 42.8 MB (beats 8.01%)  
-**Submitted:** 2026-12-15T09:38:07.018Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 42.6 MB (beats 31.03%)  
+**Submitted:** 2026-12-16T05:15:42.572Z  
 
 ```java
 class Solution 
 {
     public int lengthOfLastWord(String s) 
     {
-        ArrayList<String> list = new ArrayList<>(Arrays.asList(s.split("\\s+")));
-        int result = list.get(list.size()-1).length();
-        return result;
+        // ArrayList<String> list = new ArrayList<>(Arrays.asList(s.split("\\s+")));
+        // int result = list.get(list.size()-1).length();
+        // return result;
+
+        s = s.trim();
+        int length = 0;
+        for(int i = s.length() - 1; i >= 0; i--)
+        {
+            if(s.charAt(i) != ' ')
+            {
+                length++;
+            }
+            else if (length > 0)
+            {
+                break;
+            }
+        }
+        return length;
     }
 }
 ```
