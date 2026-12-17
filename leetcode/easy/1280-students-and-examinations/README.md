@@ -126,9 +126,9 @@ John attended the Math exam 1 time, the Physics exam 1 time, and the Programming
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 766 ms (beats 96.19%)  
+**Runtime:** 747 ms (beats 97.93%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-17T07:53:50.267Z  
+**Submitted:** 2026-12-17T07:54:04.851Z  
 
 ```sql
 # Write your MySQL query statement below
@@ -136,8 +136,8 @@ SELECT s.student_id, s.student_name, sb.subject_name, COUNT(e.student_id) AS att
 FROM Students s
 CROSS JOIN Subjects sb 
 LEFT JOIN Examinations e
-ON s.student_id = e.student_id
-AND sb.subject_name = e.subject_name
+    ON s.student_id = e.student_id
+    AND sb.subject_name = e.subject_name
 GROUP BY s.student_id, s.student_name, sb.subject_name
 ORDER BY s.student_id, s.student_name, sb.subject_name;
 
