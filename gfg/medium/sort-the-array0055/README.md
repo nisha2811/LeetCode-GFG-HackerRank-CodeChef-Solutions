@@ -11,7 +11,7 @@ _Description not available._
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-18T06:21:11.456Z  
+**Submitted:** 2026-12-18T06:22:29.366Z  
 
 ```java
 import java.util.*;
