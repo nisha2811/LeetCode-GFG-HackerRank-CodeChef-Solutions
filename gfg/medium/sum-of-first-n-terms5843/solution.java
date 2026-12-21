@@ -3,11 +3,17 @@ class Solution
     int sumOfSeries(int n) 
     {
         // code here
-        int sum = 0;
-        for(int i=1; i<=n; i++)
+        // int sum = 0;
+        // for(int i=1; i<=n; i++)
+        // {
+        //     sum = sum + (i*i*i);
+        // }
+        // return sum;
+        
+        if(n == 0)
         {
-            sum = sum + (i*i*i);
+            return 0;
         }
-        return sum;
+        return n*n*n + sumOfSeries(n - 1);
     }
 }
