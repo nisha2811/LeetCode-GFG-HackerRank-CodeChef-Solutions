@@ -23,7 +23,7 @@ Explanation: -2 is greatest among the three
 **Language:** Java  
 **Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T06:42:24.757Z  
+**Submitted:** 2026-12-21T06:43:50.590Z  
 
 ```java
 import java.util.Scanner;
@@ -51,6 +51,8 @@ class GFG
         {
             System.out.print(c);
         }
+        
+        // System.out.print(Math.max(Math.max(a,b),c));
     }
 }
 ```
