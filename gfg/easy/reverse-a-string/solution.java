@@ -5,20 +5,22 @@ class Solution
     public static String reverseString(String s) 
     {
         // code here
-        StringBuilder sb = new StringBuilder(s);
-        return sb.reverse().toString();
+        // StringBuilder sb = new StringBuilder(s);
+        // return sb.reverse().toString();
         
-        // char[] c = s.toCharArray();
-        // int left = 0;
-        // int right = c.length - 1;
-        // while(left < right)
-        // {
-        //     char temp = c[left];
-        //     c[left] = c[right];
-        //     c[right] = temp;
-        //     left++;
-        //     right--;
-        // }
+        char[] c = s.toCharArray();
+        int left = 0;
+        int right = c.length - 1;
+        while(left < right)
+        {
+            char temp = c[left];
+            c[left] = c[right];
+            c[right] = temp;
+            left++;
+            right--;
+        }
+        return new String(c);
+        
         // String reversed = new String(c);
         // return reversed;
         
