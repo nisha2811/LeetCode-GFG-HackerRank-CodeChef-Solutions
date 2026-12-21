@@ -11,7 +11,7 @@ _Description not available._
 **Language:** Java  
 **Runtime:** 0.07 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T06:33:38.246Z  
+**Submitted:** 2026-12-21T06:34:54.670Z  
 
 ```java
 class Solution
@@ -19,6 +19,19 @@ class Solution
     public static int gcd(int a, int b)
     {
         // code here
+        if(b == 0){
+                    return a;
+                }
+
+                return gcd(b, a % b);
+        // while (b != 0)
+        // {
+        //     int rem = a % b;
+        //     a = b;
+        //     b = rem;
+        // }
+        // return a;
+        
         // if (a == 0 || b == 0)
         // {
         //     return Math.max(a,b);
@@ -33,13 +46,6 @@ class Solution
         //     result--;
         // }
         // return result;
-        while (b != 0)
-        {
-            int rem = a % b;
-            a = b;
-            b = rem;
-        }
-        return a;
     }
 }
 
