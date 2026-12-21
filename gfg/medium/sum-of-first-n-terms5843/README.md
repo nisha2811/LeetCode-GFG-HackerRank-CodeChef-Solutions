@@ -9,9 +9,9 @@ _Description not available._
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.06 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T06:38:25.938Z  
+**Submitted:** 2026-12-21T06:39:06.641Z  
 
 ```java
 class Solution 
@@ -19,12 +19,18 @@ class Solution
     int sumOfSeries(int n) 
     {
         // code here
-        int sum = 0;
-        for(int i=1; i<=n; i++)
+        // int sum = 0;
+        // for(int i=1; i<=n; i++)
+        // {
+        //     sum = sum + (i*i*i);
+        // }
+        // return sum;
+        
+        if(n == 0)
         {
-            sum = sum + (i*i*i);
+            return 0;
         }
-        return sum;
+        return n*n*n + sumOfSeries(n - 1);
     }
 }
 ```
