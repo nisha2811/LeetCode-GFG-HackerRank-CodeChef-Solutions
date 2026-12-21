@@ -3,6 +3,19 @@ class Solution
     public static int gcd(int a, int b)
     {
         // code here
+        if(b == 0){
+                    return a;
+                }
+
+                return gcd(b, a % b);
+        // while (b != 0)
+        // {
+        //     int rem = a % b;
+        //     a = b;
+        //     b = rem;
+        // }
+        // return a;
+        
         // if (a == 0 || b == 0)
         // {
         //     return Math.max(a,b);
@@ -17,12 +30,5 @@ class Solution
         //     result--;
         // }
         // return result;
-        while (b != 0)
-        {
-            int rem = a % b;
-            a = b;
-            b = rem;
-        }
-        return a;
     }
 }
