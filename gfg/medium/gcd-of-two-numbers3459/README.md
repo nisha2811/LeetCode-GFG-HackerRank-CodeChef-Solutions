@@ -9,9 +9,9 @@ _Description not available._
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.07 s  
+**Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T06:34:54.670Z  
+**Submitted:** 2026-12-21T06:35:35.965Z  
 
 ```java
 class Solution
@@ -19,18 +19,21 @@ class Solution
     public static int gcd(int a, int b)
     {
         // code here
-        if(b == 0){
-                    return a;
-                }
-
-                return gcd(b, a % b);
-        // while (b != 0)
+        while (b != 0)
+        {
+            int rem = a % b;
+            a = b;
+            b = rem;
+        }
+        return a;
+        
+        
+        // if(b == 0)
         // {
-        //     int rem = a % b;
-        //     a = b;
-        //     b = rem;
+        //     return a;
         // }
-        // return a;
+        // return gcd(b, a % b);
+                
         
         // if (a == 0 || b == 0)
         // {
